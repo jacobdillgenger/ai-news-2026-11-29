@@ -1,10 +1,11 @@
 # AI News · 29 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **30** digests · **82** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **31** digests · **84** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 17:41 | 2 | [2026-11-29_1741.md](2026-11-29_1741.md) | Supercomputer-Simulation: KI berechnet die Geschichte unserer Milchstraße |
 | 17:19 | 3 | [2026-11-29_1719.md](2026-11-29_1719.md) | Samsung отказалась снижать цены на комплектующие для Apple |
 | 17:02 | 6 | [2026-11-29_1702.md](2026-11-29_1702.md) | Musk says Google wants to rent more computing power from SpaceX |
 | 16:32 | 4 | [2026-11-29_1632.md](2026-11-29_1632.md) | Google вернулась в лидеры гонки ИИ — глава DeepMind рассказал, что именно помогло |
