@@ -1,10 +1,11 @@
 # AI News · 29 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **6** digests · **7** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **7** digests · **9** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 06:32 | 2 | [2026-11-29_0632.md](2026-11-29_0632.md) | This Bengaluru Deeptech Startup Pairs Sniffer Dogs With AI to Screen for Cancer |
 | 05:27 | 1 | [2026-11-29_0527.md](2026-11-29_0527.md) | Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis… |
 | 05:00 | 1 | [2026-11-29_0500.md](2026-11-29_0500.md) | Samsung Electronics Plans CES Debut for Humanoid Prototype |
 | 04:03 | 1 | [2026-11-29_0403.md](2026-11-29_0403.md) | Arvica Cloud Secures US$28M Commitment for Queensland AI Data Centre |
