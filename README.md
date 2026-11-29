@@ -1,10 +1,11 @@
 # AI News · 29 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **26** digests · **68** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **27** digests · **69** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 16:09 | 1 | [2026-11-29_1609.md](2026-11-29_1609.md) | This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak?… |
 | 15:44 | 5 | [2026-11-29_1544.md](2026-11-29_1544.md) | Trella Secures $22M Pre-Series C After Reporting Profitability |
 | 15:15 | 3 | [2026-11-29_1515.md](2026-11-29_1515.md) | Philosopher Thomas Nagel calls the idea of AI consciousness "just ridiculous" |
 | 14:05 | 9 | [2026-11-29_1405.md](2026-11-29_1405.md) | El INE ya permite conectar agentes de IA con su MCP oficial. Acabo de probarlo y me ha cr… |
