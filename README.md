@@ -1,10 +1,11 @@
 # AI News · 29 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **34** digests · **90** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **35** digests · **94** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:22 | 4 | [2026-11-29_1922.md](2026-11-29_1922.md) | Streit zwischen Apple und OpenAI eskaliert: ChatGPT-Anbieter reicht Gegenklage ein |
 | 19:02 | 4 | [2026-11-29_1902.md](2026-11-29_1902.md) | AI may not have a soul, but our encounters with it may transform ours \| Letter |
 | 18:43 | 1 | [2026-11-29_1843.md](2026-11-29_1843.md) | Ведущие криптографы мира создали группу реагирования на взломы криптосистем |
 | 18:07 | 1 | [2026-11-29_1807.md](2026-11-29_1807.md) | В Северной Корее представили ИИ-чат-бот «Источник мудрости» — политику ему обсуждать запр… |
