@@ -1,10 +1,11 @@
 # AI News · 29 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **4** digests · **5** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **5** digests · **6** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 05:00 | 1 | [2026-11-29_0500.md](2026-11-29_0500.md) | Samsung Electronics Plans CES Debut for Humanoid Prototype |
 | 04:03 | 1 | [2026-11-29_0403.md](2026-11-29_0403.md) | Arvica Cloud Secures US$28M Commitment for Queensland AI Data Centre |
 | 02:57 | 1 | [2026-11-29_0257.md](2026-11-29_0257.md) | Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run |
 | 01:44 | 2 | [2026-11-29_0144.md](2026-11-29_0144.md) | Why are Nvidia’s AI chips special? |
