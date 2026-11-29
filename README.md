@@ -1,10 +1,11 @@
 # AI News · 29 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **8** digests · **10** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **9** digests · **12** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:36 | 2 | [2026-11-29_0736.md](2026-11-29_0736.md) | AI is tackling one of healthcare’s least glamorous problems: The staff rota |
 | 07:09 | 1 | [2026-11-29_0709.md](2026-11-29_0709.md) | Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions |
 | 06:32 | 2 | [2026-11-29_0632.md](2026-11-29_0632.md) | This Bengaluru Deeptech Startup Pairs Sniffer Dogs With AI to Screen for Cancer |
 | 05:27 | 1 | [2026-11-29_0527.md](2026-11-29_0527.md) | Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis… |
