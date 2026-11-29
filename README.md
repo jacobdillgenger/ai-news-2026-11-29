@@ -1,10 +1,11 @@
 # AI News · 29 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **32** digests · **85** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **33** digests · **86** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 18:43 | 1 | [2026-11-29_1843.md](2026-11-29_1843.md) | Ведущие криптографы мира создали группу реагирования на взломы криптосистем |
 | 18:07 | 1 | [2026-11-29_1807.md](2026-11-29_1807.md) | В Северной Корее представили ИИ-чат-бот «Источник мудрости» — политику ему обсуждать запр… |
 | 17:41 | 2 | [2026-11-29_1741.md](2026-11-29_1741.md) | Supercomputer-Simulation: KI berechnet die Geschichte unserer Milchstraße |
 | 17:19 | 3 | [2026-11-29_1719.md](2026-11-29_1719.md) | Samsung отказалась снижать цены на комплектующие для Apple |
