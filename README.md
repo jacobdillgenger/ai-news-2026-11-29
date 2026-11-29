@@ -1,10 +1,11 @@
 # AI News · 29 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **12** digests · **15** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **13** digests · **19** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 10:03 | 4 | [2026-11-29_1003.md](2026-11-29_1003.md) | Стартап Embo собрал $110 млн на создание «ИИ-мозга» для роботов, который учится по видео… |
 | 09:34 | 1 | [2026-11-29_0934.md](2026-11-29_0934.md) | Linux-Kernel: KI-Fehlerberichte besiegeln das Aus eines alten Treibers |
 | 09:13 | 1 | [2026-11-29_0913.md](2026-11-29_0913.md) | Claude обвинили в саботаже ИИ-исследований: Anthropic перегнула с защитой от конкурентов |
 | 08:53 | 1 | [2026-11-29_0853.md](2026-11-29_0853.md) | На МКС отправят установку для роботизированной сварки: Falcon 9 готовится запустить грузо… |
