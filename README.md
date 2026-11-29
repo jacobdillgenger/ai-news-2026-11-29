@@ -1,10 +1,11 @@
 # AI News · 29 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **18** digests · **38** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **19** digests · **41** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:13 | 3 | [2026-11-29_1213.md](2026-11-29_1213.md) | Kliniken schränken zunehmend smarte Kamerabrillen ein |
 | 11:55 | 5 | [2026-11-29_1155.md](2026-11-29_1155.md) | Black Friday war laut Stripe-Daten der bisher geschäftigste Tag für KI-Shopping-Agenten |
 | 11:32 | 1 | [2026-11-29_1132.md](2026-11-29_1132.md) | AI's 22-minute archive find has historians wondering whether their math moment has arrived |
 | 11:13 | 7 | [2026-11-29_1113.md](2026-11-29_1113.md) | У PS5 Pro самые высокие настройки, а настройки для PS5 и Xbox Series X не отличаются. Поя… |
