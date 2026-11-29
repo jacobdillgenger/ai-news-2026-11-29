@@ -1,10 +1,11 @@
 # AI News · 29 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **14** digests · **22** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **15** digests · **25** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 10:43 | 3 | [2026-11-29_1043.md](2026-11-29_1043.md) | Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data |
 | 10:27 | 3 | [2026-11-29_1027.md](2026-11-29_1027.md) | Собственный ИИ-ускоритель Amazon Trainium3 обошёл Nvidia по экономике генерации токенов |
 | 10:03 | 4 | [2026-11-29_1003.md](2026-11-29_1003.md) | Стартап Embo собрал $110 млн на создание «ИИ-мозга» для роботов, который учится по видео… |
 | 09:34 | 1 | [2026-11-29_0934.md](2026-11-29_0934.md) | Linux-Kernel: KI-Fehlerberichte besiegeln das Aus eines alten Treibers |
