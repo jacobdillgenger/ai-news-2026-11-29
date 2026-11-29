@@ -1,10 +1,11 @@
 # AI News · 29 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **27** digests · **69** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **28** digests · **73** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 16:32 | 4 | [2026-11-29_1632.md](2026-11-29_1632.md) | Google вернулась в лидеры гонки ИИ — глава DeepMind рассказал, что именно помогло |
 | 16:09 | 1 | [2026-11-29_1609.md](2026-11-29_1609.md) | This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak?… |
 | 15:44 | 5 | [2026-11-29_1544.md](2026-11-29_1544.md) | Trella Secures $22M Pre-Series C After Reporting Profitability |
 | 15:15 | 3 | [2026-11-29_1515.md](2026-11-29_1515.md) | Philosopher Thomas Nagel calls the idea of AI consciousness "just ridiculous" |
