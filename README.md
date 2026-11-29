@@ -1,10 +1,11 @@
 # AI News · 29 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **10** digests · **13** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **11** digests · **14** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 09:13 | 1 | [2026-11-29_0913.md](2026-11-29_0913.md) | Claude обвинили в саботаже ИИ-исследований: Anthropic перегнула с защитой от конкурентов |
 | 08:53 | 1 | [2026-11-29_0853.md](2026-11-29_0853.md) | На МКС отправят установку для роботизированной сварки: Falcon 9 готовится запустить грузо… |
 | 07:36 | 2 | [2026-11-29_0736.md](2026-11-29_0736.md) | AI is tackling one of healthcare’s least glamorous problems: The staff rota |
 | 07:09 | 1 | [2026-11-29_0709.md](2026-11-29_0709.md) | Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions |
