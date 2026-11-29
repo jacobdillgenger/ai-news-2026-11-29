@@ -1,10 +1,11 @@
 # AI News · 29 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **36** digests · **96** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **37** digests · **97** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 20:06 | 1 | [2026-11-29_2006.md](2026-11-29_2006.md) | SpaceX скупает частоты для прямого подключения смартфонов к интернет-спутникам Starlink —… |
 | 19:44 | 2 | [2026-11-29_1944.md](2026-11-29_1944.md) | Weniger Personal am Bohrturm: Wie KI in der US-Ölindustrie gefährliche Jobs ablöst |
 | 19:22 | 4 | [2026-11-29_1922.md](2026-11-29_1922.md) | Streit zwischen Apple und OpenAI eskaliert: ChatGPT-Anbieter reicht Gegenklage ein |
 | 19:02 | 4 | [2026-11-29_1902.md](2026-11-29_1902.md) | AI may not have a soul, but our encounters with it may transform ours \| Letter |
