@@ -1,10 +1,11 @@
 # AI News · 29 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **16** digests · **32** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **17** digests · **33** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 11:32 | 1 | [2026-11-29_1132.md](2026-11-29_1132.md) | AI's 22-minute archive find has historians wondering whether their math moment has arrived |
 | 11:13 | 7 | [2026-11-29_1113.md](2026-11-29_1113.md) | У PS5 Pro самые высокие настройки, а настройки для PS5 и Xbox Series X не отличаются. Поя… |
 | 10:43 | 3 | [2026-11-29_1043.md](2026-11-29_1043.md) | Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data |
 | 10:27 | 3 | [2026-11-29_1027.md](2026-11-29_1027.md) | Собственный ИИ-ускоритель Amazon Trainium3 обошёл Nvidia по экономике генерации токенов |
