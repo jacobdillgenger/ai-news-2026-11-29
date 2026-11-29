@@ -1,10 +1,11 @@
 # AI News · 29 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **23** digests · **51** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **24** digests · **60** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 14:05 | 9 | [2026-11-29_1405.md](2026-11-29_1405.md) | El INE ya permite conectar agentes de IA con su MCP oficial. Acabo de probarlo y me ha cr… |
 | 13:46 | 2 | [2026-11-29_1346.md](2026-11-29_1346.md) | Anthropic rejects claims that Claude sabotages coding work tied to AI development |
 | 13:19 | 3 | [2026-11-29_1319.md](2026-11-29_1319.md) | Anthropic widerspricht Sabotage-Vorwürfen gegen Claude bei KI-Programmieraufgaben |
 | 12:52 | 1 | [2026-11-29_1252.md](2026-11-29_1252.md) | China's aging villages play host to AI talent hubs |
