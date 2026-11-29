@@ -1,10 +1,11 @@
 # AI News · 29 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **38** digests · **99** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **39** digests · **101** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 22:04 | 2 | [2026-11-29_2204.md](2026-11-29_2204.md) | Lockheed Martin Sends Robotic Welding Payload to Space Station |
 | 21:16 | 2 | [2026-11-29_2116.md](2026-11-29_2116.md) | Claude помог обнаружить уязвимость, позволяющую удалённо включать тормоза чужого прицепа |
 | 20:06 | 1 | [2026-11-29_2006.md](2026-11-29_2006.md) | SpaceX скупает частоты для прямого подключения смартфонов к интернет-спутникам Starlink —… |
 | 19:44 | 2 | [2026-11-29_1944.md](2026-11-29_1944.md) | Weniger Personal am Bohrturm: Wie KI in der US-Ölindustrie gefährliche Jobs ablöst |
