@@ -1,10 +1,11 @@
 # AI News · 29 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **41** digests · **103** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **42** digests · **105** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 23:08 | 2 | [2026-11-29_2308.md](2026-11-29_2308.md) | From smart contact lenses to smart bandages, tech is getting closer to the human body |
 | 22:41 | 1 | [2026-11-29_2241.md](2026-11-29_2241.md) | Whatever you do with AI, don’t use it to secretly record your dates |
 | 22:23 | 1 | [2026-11-29_2223.md](2026-11-29_2223.md) | How do AI note-taking earbuds work? |
 | 22:04 | 2 | [2026-11-29_2204.md](2026-11-29_2204.md) | Lockheed Martin Sends Robotic Welding Payload to Space Station |
