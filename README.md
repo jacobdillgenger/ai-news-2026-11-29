@@ -1,10 +1,11 @@
 # AI News · 29 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **35** digests · **94** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **36** digests · **96** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:44 | 2 | [2026-11-29_1944.md](2026-11-29_1944.md) | Weniger Personal am Bohrturm: Wie KI in der US-Ölindustrie gefährliche Jobs ablöst |
 | 19:22 | 4 | [2026-11-29_1922.md](2026-11-29_1922.md) | Streit zwischen Apple und OpenAI eskaliert: ChatGPT-Anbieter reicht Gegenklage ein |
 | 19:02 | 4 | [2026-11-29_1902.md](2026-11-29_1902.md) | AI may not have a soul, but our encounters with it may transform ours \| Letter |
 | 18:43 | 1 | [2026-11-29_1843.md](2026-11-29_1843.md) | Ведущие криптографы мира создали группу реагирования на взломы криптосистем |
