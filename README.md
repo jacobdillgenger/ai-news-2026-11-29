@@ -1,10 +1,11 @@
 # AI News · 29 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **20** digests · **45** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **21** digests · **46** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:52 | 1 | [2026-11-29_1252.md](2026-11-29_1252.md) | China's aging villages play host to AI talent hubs |
 | 12:36 | 4 | [2026-11-29_1236.md](2026-11-29_1236.md) | Объём чуть больше полулитра, но можно установить 96 ГБ ОЗУ и два SSD. Представлены мини-П… |
 | 12:13 | 3 | [2026-11-29_1213.md](2026-11-29_1213.md) | Kliniken schränken zunehmend smarte Kamerabrillen ein |
 | 11:55 | 5 | [2026-11-29_1155.md](2026-11-29_1155.md) | Black Friday war laut Stripe-Daten der bisher geschäftigste Tag für KI-Shopping-Agenten |
